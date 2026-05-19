@@ -62,7 +62,7 @@
     "mp-webpack-plugin": "latest",
     "webpack": "^4.41.4",
     "webpack-cli": "^4.2.0",
-    "webpack-dev-server": "^3.11.0",
+    "webpack-dev-server": "^5.2.4",
     "babel-plugin-transform-default-import": "^1.0.0"
   }
 }
